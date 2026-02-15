@@ -13,6 +13,9 @@
 # testing
 /coverage
 
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
 # next.js
 /.next/
 /out/
